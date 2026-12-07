@@ -78,6 +78,10 @@ no network calls and require no model-provider credentials.
 The editorial rules live in `meta-prompt.md`; the approved direction and
 delivery phases live in `book/project-charter.md`.
 
+## Native 3D character production
+
+The canonical Blender-to-Godot character workflow is [Characters/blender/CHARACTER_PRODUCTION_WORKFLOW.md](Characters/blender/CHARACTER_PRODUCTION_WORKFLOW.md). Start at [Characters/blender/README.md](Characters/blender/README.md); the first pilot is Akvan Div. The companion agent skill is `.agents/skills/tahmures-character-design/SKILL.md`. This native 3D pipeline is separate from the existing 2D recovery and chapter-animation workflows.
+
 ## Character work with Google AI Studio
 
 For the private-repository workflow on branch `main`, start with the
