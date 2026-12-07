@@ -1,15 +1,15 @@
 ---
 name: tahmures-character-design
-description: Design, review, construct, and validate Tahmures characters across 2D visual development and stylized 3D Blender production. Use when creating a new mythological character, evaluating character-design workflows, or preparing a character for animation.
+description: Design, build, review, and validate Tahmures native 3D characters in Blender and integrate them into Godot. Use for character production, Blender MCP workflows, rigging, animation, GLB export, and runtime validation.
 ---
 
 # Tahmures Character Design & Production
 
 ## Mission
 
-Create a repeatable character-design workflow for the Tahmures project. Preserve approved character identity while moving from 2D visual development to a stylized 3D Blender character.
+Route Tahmures character work through the canonical native 3D production workflow at Characters/blender/CHARACTER_PRODUCTION_WORKFLOW.md. Preserve approved identity while creating real 3D Blender assets for Godot. The default runtime deliverable is a rigged/animated 3D asset, not a sprite sheet.
 
-This skill is additive. It does not replace `skills/tahmures-blender-production/SKILL.md`, the project's approved character specifications, or its reference-governance documents.
+This skill is additive. The canonical workflow is `Characters/blender/CHARACTER_PRODUCTION_WORKFLOW.md`. Do not replace the existing Blender production skill, approved character specifications, reference-governance documents, 2D recovery project, or chapter animation pipeline.
 
 ## Authority order
 
@@ -29,6 +29,16 @@ Never use a generated concept to silently override an approved source. If the ap
 The known production direction is a **stylized 3D blockout that retains the project's paper-cut / illustrated visual language**. Treat this as the current working direction, but verify it against the latest approved project documents before making irreversible design decisions.
 
 The known target DCC version is **Blender 5.3**. Verify the actual running version before using version-specific APIs or features.
+
+## Default production target
+
+- Blender 5.3; verify the running version at the start of each session.
+- Native 3D character inside the actual Godot project.
+- GLB/glTF by default, unless the target project's import contract says otherwise.
+- Preserve the approved illustrated / paper-cut visual language; do not infer photorealism from the move to 3D.
+- The mesh, skeleton, materials, and required animation clips remain 3D at runtime. 2D sprite renders are optional derivatives only.
+
+Read `Characters/blender/CHARACTER_PRODUCTION_WORKFLOW.md` before planning or executing production. Use `Characters/blender/templates/character-production-record.md` for each new character.
 
 ## Workflow router
 
@@ -55,6 +65,8 @@ These are discovery hints, not proof that the paths or contents are unchanged. V
 
 ### B. 2D visual development
 
+This is a design/reference stage only for the default 3D pipeline. It does not mean that the final character will be a 2D cutout. The runtime target remains native 3D.
+
 Use the Game Art Direction reference skill for:
 - visual pillars and character role;
 - silhouette and shape language;
@@ -76,6 +88,8 @@ If a 2D animation strip is requested, route to Sprite Pipeline. Start from an ap
 
 ### C. 3D blockout in Blender
 
+Follow Stage 2 of `Characters/blender/CHARACTER_PRODUCTION_WORKFLOW.md` and use the existing Blender MCP bridge documented in `integrations/blender-mcp/README.md` and `integrations/blender-mcp/RUNBOOK.md`.
+
 Use the existing Tahmures Blender production skill for repository-specific construction instructions. Use the generic Game Asset Production reference only for asset inspection, normalization, validation, and packaging.
 
 Before building:
@@ -93,6 +107,8 @@ Do not assume a particular number of mesh objects, armature layout, polygon budg
 
 ### D. Materials and visual consistency
 
+Follow Stage 4 of the canonical production workflow; do not begin final materials before blockout approval.
+
 Only develop final materials after the blockout passes silhouette and proportion review.
 
 - Use the approved palette and material notes.
@@ -102,6 +118,8 @@ Only develop final materials after the blockout passes silhouette and proportion
 - Maintain a neutral clay/flat-shaded review mode alongside the final material preview.
 
 ### E. Rigging and animation readiness
+
+Follow Stages 5–6 of the canonical workflow. Rig and animate for approved, required actions; do not infer a need for a full facial/finger rig without a use case.
 
 Rig only when requested or when the production plan explicitly reaches the rigging gate.
 
@@ -115,6 +133,8 @@ Before rigging:
 Rigify may be considered for control-rig generation, but it does not automatically guarantee correct mesh weights, deformation, or a production-ready character. Test skinning and poses separately.
 
 ### F. Validation and delivery
+
+Follow Stages 7–8 of the canonical workflow. The default delivery is GLB/glTF plus actual import/runtime evidence from Godot, not a rendered sprite sheet.
 
 Run the checks that are relevant to the requested stage:
 
@@ -152,6 +172,8 @@ Run the checks that are relevant to the requested stage:
 Record what was actually checked, what failed, and what remains unverified.
 
 ## Blocking approval gates
+
+The canonical stage gates in `Characters/blender/CHARACTER_PRODUCTION_WORKFLOW.md` take precedence over this summary. For the current Akvan Div pilot, continue from `Characters/blender/akvan_div/README.md`; the existing v02 is a static blockout candidate with an empty armature, not a production rig or runtime-ready character.
 
 Do not advance past a gate without evidence and approval where required.
 
