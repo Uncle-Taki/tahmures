@@ -1,10 +1,12 @@
 # Akvan Div — live Blender blockout
 
+This character is the first pilot for the canonical [Tahmures 3D character production workflow](../CHARACTER_PRODUCTION_WORKFLOW.md). Continue from the existing v02 candidate; do not rebuild from zero or overwrite historical scenes.
+
 Final candidate: **akvan_div_base_v02.blend**. Open in Blender 5.3.0 and select scene Akvan_Inspection_v01 if needed. Original Scene is preserved. v01 and session_before_build_v01.blend are historical snapshots.
 
 Review front_v01.png and three_quarter_v01.png. The reference is packed, locked and hidden in the clean viewport; unhide Akvan_ApprovedMaster to compare. Two named cameras provide front and three-quarter views. 03_Armature is reserved and empty.
 
-Read connection-audit.md, build-validation-report.md, shot-contract-v01.md, and 09_CONTINUITY_AUDIT.md. Machine evidence is validation-v02.json and saved-file-audit-v02.log. New 3D work awaits human approval.
+Read connection-audit.md, build-validation-report.md, shot-contract-v01.md, and 09_CONTINUITY_AUDIT.md. Machine evidence is validation-v02.json and saved-file-audit-v02.log. New 3D work awaits human approval. The current v02 is a static blockout candidate: the armature is empty, and no production rig, character animation, GLB delivery, or Godot runtime integration is claimed. The next gate is owner review of the actual v02 likeness, proportions, depth, and proposed unseen surfaces.
 
 Recheck non-destructively from repository root:
 
