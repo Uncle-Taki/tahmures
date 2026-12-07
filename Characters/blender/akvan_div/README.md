@@ -6,7 +6,7 @@ Final candidate: **akvan_div_base_v02.blend**. Open in Blender 5.3.0 and select 
 
 Review front_v01.png and three_quarter_v01.png. The reference is packed, locked and hidden in the clean viewport; unhide Akvan_ApprovedMaster to compare. Two named cameras provide front and three-quarter views. 03_Armature is reserved and empty.
 
-Read connection-audit.md, build-validation-report.md, shot-contract-v01.md, and 09_CONTINUITY_AUDIT.md. Machine evidence is validation-v02.json and saved-file-audit-v02.log. New 3D work awaits human approval. The current v02 is a static blockout candidate: the armature is empty, and no production rig, character animation, GLB delivery, or Godot runtime integration is claimed. The next gate is owner review of the actual v02 likeness, proportions, depth, and proposed unseen surfaces.
+Read connection-audit.md, build-validation-report.md, shot-contract-v01.md, and 09_CONTINUITY_AUDIT.md. Machine evidence is validation-v02.json and saved-file-audit-v02.log. Owner approval recorded 2026-12-07: Akvan Div is approved as the pilot for the Tahmures native 3D character workflow. This approves the pilot selection and continuation of the workflow only; it does not approve the v02 visual design, likeness, 3D interpretation, production topology, rig, animation, or runtime readiness. The current v02 is a static blockout candidate: the armature is empty, and no production rig, character animation, GLB delivery, or Godot runtime integration is claimed. The next gate is owner review of the actual v02 likeness, proportions, depth, and proposed unseen surfaces.
 
 Recheck non-destructively from repository root:
 
